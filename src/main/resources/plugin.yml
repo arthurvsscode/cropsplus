@@ -1,9 +1,20 @@
-name: BanPanel
-version: 1.0
-main: com.example.banpanel.BanPanelPlugin
-api-version: 1.20
+name: CropsPlus
+version: ${project.version}
+main: com.cropsplus.CropsPlus
+api-version: 1.21
+authors: [PluginDev]
+description: Advanced crop management system with holograms, quests, and automation.
+
 commands:
-  ban-panel:
-    description: Opens the advanced ban GUI
-    usage: /ban-panel
-    permission: banpanel.admin
+  crops:
+    description: Main command for Crops+
+    usage: /crops [args]
+    aliases: [cp, crop]
+
+permissions:
+  crops.use:
+    description: Allows use of basic crop features
+    default: true
+  crops.admin:
+    description: Admin access for configs and holograms
+    default: op

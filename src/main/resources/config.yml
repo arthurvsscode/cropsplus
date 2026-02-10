@@ -1,0 +1,33 @@
+# CROPS+ Configuration
+
+# General Settings
+holograms:
+  enabled: true
+  # Supported: TEXT_DISPLAY (1.19.4+), ARMOR_STAND (Legacy not supported in this version)
+  type: TEXT_DISPLAY
+  format: "&a&l{crop} &7- &e{growth}%"
+  height-offset: 0.5
+
+automations:
+  # Interval in seconds for automated harvesting
+  interval: 60
+  # Max automations per player
+  max-per-player: 10
+  # Radius of a field
+  field-radius: 5
+
+quests:
+  daily-amount: 4
+  # Rewards in items (Material:Amount)
+  rewards:
+    - "DIAMOND:1"
+    - "EMERALD:2"
+    - "GOLD_INGOT:5"
+    - "IRON_INGOT:8"
+
+messages:
+  prefix: "&8[&6Crops+&8] "
+  no-permission: "&cYou do not have permission to do this."
+  reload: "&aConfiguration reloaded!"
+  field-created: "&aAutomation field created at your location!"
+  limit-reached: "&cYou have reached the maximum number of automation fields."
